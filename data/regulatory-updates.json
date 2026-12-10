@@ -1,44 +1,14 @@
 {
-  "last_updated": "2026-12-10 04:45 UTC",
-  "total": 60,
-  "aml_count": 2,
-  "uk_aml_count": 1,
+  "last_updated": "2026-12-10 20:23 UTC",
+  "total": 58,
+  "aml_count": 3,
+  "uk_aml_count": 2,
   "top5_overall": [
-    {
-      "title": "Bank Sepah International Plc intention to enter administration",
-      "link": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
-      "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK sanctions were reintroduced for Sepah on 1 October 2025.Sepah remains authorised by the PRA and the FCA.The Bank of England",
-      "date": "2026-12-10T04:45:25.402945+00:00",
-      "source": "FCA",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Financial Crime",
-        "Conduct"
-      ],
-      "score": 77,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 3,
-        "aml_keywords": [
-          "str"
-        ],
-        "uk_bonus": 15,
-        "impact": 9,
-        "impact_label": "sanction",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
     {
       "title": "‘Lord of Fraud’ Hugh Rodley sentenced for child sexual abuse offences",
       "link": "https://www.nationalcrimeagency.gov.uk/news/lord-of-fraud-hugh-rodley-sentenced-for-child-sexual-abuse-offences",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961239+00:00",
+      "date": "2026-12-10T20:23:46.342424+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -66,7 +36,7 @@
       "title": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
       "link": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
       "summary": "",
-      "date": "2026-12-10T04:45:31.960949+00:00",
+      "date": "2026-12-10T20:23:46.342059+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -94,10 +64,70 @@
       "is_uk": true
     },
     {
+      "title": "Check if a business is registered for money laundering supervision",
+      "link": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+      "summary": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+      "date": "2026-12-10T12:46:06+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 75,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 5,
+        "aml_keywords": [
+          "money laundering"
+        ],
+        "uk_bonus": 15,
+        "impact": 5,
+        "impact_label": "regulation",
+        "trust": 10
+      },
+      "is_aml": true,
+      "is_uk": true
+    },
+    {
+      "title": "Making fca.org.uk simpler, clearer and easier to use",
+      "link": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+      "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantly making changes to our site to make our information and services easier to find and understand.We're keen to better und",
+      "date": "2026-12-10T20:23:38.484404+00:00",
+      "source": "FCA",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Financial Crime",
+        "Conduct"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 3,
+        "aml_keywords": [
+          "str"
+        ],
+        "uk_bonus": 15,
+        "impact": 6,
+        "impact_label": "guidance",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
       "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
       "link": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
       "summary": "Updated rules and guidance set out today by the FCA will give firms confidence to offer more help to hundreds of thousands of people.\n\nThe changes are designed to make it easier for firms to offer limited scope advice on the specific decisions consumers need help with, such as investing savings or making pension choices and to develop more tiered ongoing advice services that meet different consume",
-      "date": "2026-12-10T04:45:25.402784+00:00",
+      "date": "2026-12-10T20:23:38.484849+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -120,34 +150,6 @@
       },
       "is_aml": false,
       "is_uk": true
-    },
-    {
-      "title": "Business Income Manual",
-      "link": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual",
-      "summary": "Supplementary guidance on how to check tax calculations or work out the trading profits of a business for Self Assessment tax return.",
-      "date": "2026-12-09T15:24:30+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 6,
-        "impact_label": "guidance",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
     }
   ],
   "top5_uk_aml": [
@@ -155,7 +157,7 @@
       "title": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
       "link": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
       "summary": "",
-      "date": "2026-12-10T04:45:31.960949+00:00",
+      "date": "2026-12-10T20:23:46.342059+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -181,42 +183,44 @@
       },
       "is_aml": true,
       "is_uk": true
-    }
-  ],
-  "items": [
+    },
     {
-      "title": "Operation Stovewood – Two arrested for allegedly helping rapist flee the country",
-      "link": "https://www.nationalcrimeagency.gov.uk/news/operation-stovewood-two-arrested-for-allegedly-helping-rapist-flee-the-country",
-      "summary": "",
-      "date": "2026-12-10T04:45:31.961281+00:00",
-      "source": "NCA",
+      "title": "Check if a business is registered for money laundering supervision",
+      "link": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+      "summary": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+      "date": "2026-12-10T12:46:06+00:00",
+      "source": "HMRC",
       "country": "UK",
       "flag": "🇬🇧",
       "category": "Regulator",
       "tags": [
         "AML",
-        "Financial Crime",
-        "SAR"
+        "Tax",
+        "Financial Crime"
       ],
-      "score": 65,
+      "score": 75,
       "score_breakdown": {
         "recency": 40,
         "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
+        "aml": 5,
+        "aml_keywords": [
+          "money laundering"
+        ],
         "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
+        "impact": 5,
+        "impact_label": "regulation",
         "trust": 10
       },
-      "is_aml": false,
+      "is_aml": true,
       "is_uk": true
-    },
+    }
+  ],
+  "items": [
     {
       "title": "‘Lord of Fraud’ Hugh Rodley sentenced for child sexual abuse offences",
       "link": "https://www.nationalcrimeagency.gov.uk/news/lord-of-fraud-hugh-rodley-sentenced-for-child-sexual-abuse-offences",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961239+00:00",
+      "date": "2026-12-10T20:23:46.342424+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -244,7 +248,7 @@
       "title": "Father and son smuggled cannabis on flight from Thailand",
       "link": "https://www.nationalcrimeagency.gov.uk/news/father-and-son-smuggled-cannabis-on-flight-from-thailand",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961197+00:00",
+      "date": "2026-12-10T20:23:46.342371+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -272,7 +276,7 @@
       "title": "Crime group members jailed after £30m cocaine recovery from sea",
       "link": "https://www.nationalcrimeagency.gov.uk/news/crime-group-members-jailed-after-30m-cocaine-recovery-from-sea",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961148+00:00",
+      "date": "2026-12-10T20:23:46.342310+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -300,7 +304,7 @@
       "title": "Three more arrests in Clacton ‘people smuggling’ investigation",
       "link": "https://www.nationalcrimeagency.gov.uk/news/three-more-arrests-in-clacton-people-smuggling-investigation",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961103+00:00",
+      "date": "2026-12-10T20:23:46.342241+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -328,7 +332,7 @@
       "title": "NCA makes three arrests in major international people smuggling operation",
       "link": "https://www.nationalcrimeagency.gov.uk/news/nca-makes-three-arrests-in-major-international-people-smuggling-operation",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961058+00:00",
+      "date": "2026-12-10T20:23:46.342185+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -356,7 +360,7 @@
       "title": "New national operation launched to tackle organised drug facilitated sexual assault",
       "link": "https://www.nationalcrimeagency.gov.uk/news/new-national-operation-launched-to-tackle-organised-drug-facilitated-sexual-assault",
       "summary": "",
-      "date": "2026-12-10T04:45:31.961005+00:00",
+      "date": "2026-12-10T20:23:46.342126+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -384,7 +388,7 @@
       "title": "Luxury London properties forfeited following two further Unexplained Wealth Orders",
       "link": "https://www.nationalcrimeagency.gov.uk/news/luxury-london-properties-forfeited-following-two-further-unexplained-wealth-orders",
       "summary": "",
-      "date": "2026-12-10T04:45:31.960949+00:00",
+      "date": "2026-12-10T20:23:46.342059+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -415,7 +419,7 @@
       "title": "Two more men charged over ‘Mexican’ meth conspiracy plot",
       "link": "https://www.nationalcrimeagency.gov.uk/news/two-more-men-charged-over-mexican-meth-conspiracy-plot",
       "summary": "",
-      "date": "2026-12-10T04:45:31.960884+00:00",
+      "date": "2026-12-10T20:23:46.341967+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -443,7 +447,7 @@
       "title": "Man hid cannabis in specially built concealment in ferry smuggling attempt",
       "link": "https://www.nationalcrimeagency.gov.uk/news/man-hid-cannabis-in-specially-built-concealment-in-ferry-smuggling-attempt",
       "summary": "",
-      "date": "2026-12-10T04:45:31.960627+00:00",
+      "date": "2026-12-10T20:23:46.341886+00:00",
       "source": "NCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -468,64 +472,38 @@
       "is_uk": true
     },
     {
-      "title": "New Q&As available",
-      "link": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-27",
-      "summary": "New Q&amp;As available\n  \n16 October 2026\n\n\n      \n              CCP\n              Digital Finance and Innovation\n          \n  \n            \n\n\nThe European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published the following question and answer:\n\n\n\n\n      \n            European crowdfunding service providers for business\n\nCrowdfunding service providers that ch",
-      "date": "2026-12-10T04:45:27.947052+00:00",
-      "source": "ESMA",
-      "country": "EU",
-      "flag": "🇪🇺",
+      "title": "Arrest made in NCA people smuggling investigation",
+      "link": "https://www.nationalcrimeagency.gov.uk/news/arrest-made-in-nca-people-smuggling-investigation",
+      "summary": "",
+      "date": "2026-12-10T20:23:46.341566+00:00",
+      "source": "NCA",
+      "country": "UK",
+      "flag": "🇬🇧",
       "category": "Regulator",
       "tags": [
-        "Market Integrity",
-        "Capital Markets"
+        "AML",
+        "Financial Crime",
+        "SAR"
       ],
-      "score": 50,
+      "score": 65,
       "score_breakdown": {
         "recency": 40,
         "recency_label": "today",
         "aml": 0,
         "aml_keywords": [],
-        "uk_bonus": 0,
+        "uk_bonus": 15,
         "impact": 0,
         "impact_label": "informational",
         "trust": 10
       },
       "is_aml": false,
-      "is_uk": false
-    },
-    {
-      "title": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services",
-      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction",
-      "summary": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services\n  \n20 October 2026\n\n\n      \n              Guidelines and Technical standards\n              Post Trading\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has outlined the conditions that providers and users of post-trade risk re",
-      "date": "2026-12-10T04:45:27.947002+00:00",
-      "source": "ESMA",
-      "country": "EU",
-      "flag": "🇪🇺",
-      "category": "Regulator",
-      "tags": [
-        "Market Integrity",
-        "Capital Markets"
-      ],
-      "score": 56,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 0,
-        "impact": 6,
-        "impact_label": "guideline",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": false
+      "is_uk": true
     },
     {
       "title": "ESMA streamlines several Q&As as part of simplification efforts",
       "link": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts",
       "summary": "ESMA streamlines several Q&amp;As as part of simplification efforts\n  \n22 October 2026\n\n\n      \n              Market Abuse\n              MiFID - Secondary Markets\n              Short Selling\n              Simplification and Burden Reduction\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, has updated its Questions and Answers (Q&amp;A",
-      "date": "2026-12-10T04:45:27.946963+00:00",
+      "date": "2026-12-10T20:23:41.690967+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -555,7 +533,7 @@
       "title": "ESMA proposes simpler EU Taxonomy reporting",
       "link": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting",
       "summary": "ESMA proposes simpler EU Taxonomy reporting\n  \n29 October 2026\n\n\n      \n              Issuer disclosure\n              Sustainable finance\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its Final Report providing technical advice to the European Commission on simplifying key performance indicators un",
-      "date": "2026-12-10T04:45:27.946919+00:00",
+      "date": "2026-12-10T20:23:41.690911+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -582,7 +560,7 @@
       "title": "ESMA publishes latest edition of its newsletter",
       "link": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45",
       "summary": "ESMA publishes latest edition of its newsletter\n  \n29 October 2026\n\n\n      \n              ESMA newsletter\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published today the latest edition of its Spotlight on Markets newsletter, covering key activities and publications from September and October 2026.\n\n      \n",
-      "date": "2026-12-10T04:45:27.946870+00:00",
+      "date": "2026-12-10T20:23:41.690848+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -609,7 +587,7 @@
       "title": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
       "link": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance",
       "summary": "EU seeks nominations for stakeholder group on tokenisation standards in finance\n  \n09 November 2026\n\n\n      \n              Digital Finance and Innovation\n          \n  \n            The European Central Bank (ECB), together with the European Commission and the European Securities and Markets Authority (ESMA), is calling upon wholesale financial industry stakeholders to express their interest in join",
-      "date": "2026-12-10T04:45:27.946824+00:00",
+      "date": "2026-12-10T20:23:41.690790+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -638,7 +616,7 @@
       "title": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
       "link": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment",
       "summary": "DRSP supervisory responsibilities remain unchanged following ESMA assessment\n  \n18 November 2026\n\n\n      \n              Market data\n              Supervision\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has finalised its annual assessment of the derogation criteria for Data Reporting Services Providers (DRSPs).",
-      "date": "2026-12-10T04:45:27.946780+00:00",
+      "date": "2026-12-10T20:23:41.690735+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -665,7 +643,7 @@
       "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
       "link": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa",
       "summary": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents\n  \n30 November 2026\n\n\n      \n              Board of Appeal\n              Joint Committee\n          \n  \n            The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life",
-      "date": "2026-12-10T04:45:27.946734+00:00",
+      "date": "2026-12-10T20:23:41.690678+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -692,7 +670,7 @@
       "title": "ESMA and national authorities to examine the use of AI in investment services",
       "link": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
       "summary": "ESMA and national authorities to examine the use of AI in investment services\n  \n01 December 2026\n\n\n      \n              Investor protection\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial i",
-      "date": "2026-12-10T04:45:27.946683+00:00",
+      "date": "2026-12-10T20:23:41.690619+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -719,7 +697,7 @@
       "title": "New EU-wide repository brings together financial education initiatives from national financial authorities",
       "link": "https://www.esma.europa.eu/press-news/esma-news/new-eu-wide-repository-brings-together-financial-education-initiatives",
       "summary": "New EU-wide repository brings together financial education initiatives from national financial authorities\n  \n09 December 2026\n\n\n      \n              Investor protection\n              Joint Committee\n          \n  \n            The three European Supervisory Authorities (EBA, EIOPA, and ESMA) published a repository bringing together 354 financial education initiatives carried out by national financi",
-      "date": "2026-12-10T04:45:27.946611+00:00",
+      "date": "2026-12-10T20:23:41.690555+00:00",
       "source": "ESMA",
       "country": "EU",
       "flag": "🇪🇺",
@@ -743,20 +721,19 @@
       "is_uk": false
     },
     {
-      "title": "Bank Sepah International Plc intention to enter administration",
-      "link": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
-      "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK sanctions were reintroduced for Sepah on 1 October 2025.Sepah remains authorised by the PRA and the FCA.The Bank of England",
-      "date": "2026-12-10T04:45:25.402945+00:00",
-      "source": "FCA",
-      "country": "UK",
-      "flag": "🇬🇧",
+      "title": "Jimmy Kvarnström appointed Vice-Chair of ESMA",
+      "link": "https://www.esma.europa.eu/press-news/esma-news/jimmy-kvarnstrom-appointed-vice-chair-esma",
+      "summary": "Jimmy Kvarnström appointed Vice-Chair of ESMA\n  \n10 December 2026\n\n\n      \n              About ESMA\n              Board of Supervisors\n              Press Releases\n          \n  \n            The Board of Supervisors of the European Securities and Markets Authority (ESMA) has appointed Jimmy Kvarnström as its next Vice-Chair.\n\n      \n            Mr Kvarnström is the Executive Director of Markets at ",
+      "date": "2026-12-10T20:23:41.690485+00:00",
+      "source": "ESMA",
+      "country": "EU",
+      "flag": "🇪🇺",
       "category": "Regulator",
       "tags": [
-        "AML",
-        "Financial Crime",
-        "Conduct"
+        "Market Integrity",
+        "Capital Markets"
       ],
-      "score": 77,
+      "score": 53,
       "score_breakdown": {
         "recency": 40,
         "recency_label": "today",
@@ -764,19 +741,46 @@
         "aml_keywords": [
           "str"
         ],
-        "uk_bonus": 15,
-        "impact": 9,
-        "impact_label": "sanction",
+        "uk_bonus": 0,
+        "impact": 0,
+        "impact_label": "informational",
         "trust": 10
       },
       "is_aml": false,
-      "is_uk": true
+      "is_uk": false
+    },
+    {
+      "title": "ESMA identifies areas for improvement in intangible assets reporting",
+      "link": "https://www.esma.europa.eu/press-news/esma-news/esma-identifies-areas-improvement-intangible-assets-reporting",
+      "summary": "ESMA identifies areas for improvement in intangible assets reporting\n  \n10 December 2026\n\n\n      \n              Financial reporting\n              Issuer disclosure\n          \n  \n            The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, publishes More than meets the eye: A thematic study on the accounting of intangible assets in the EEA. ",
+      "date": "2026-12-10T20:23:41.690386+00:00",
+      "source": "ESMA",
+      "country": "EU",
+      "flag": "🇪🇺",
+      "category": "Regulator",
+      "tags": [
+        "Market Integrity",
+        "Capital Markets"
+      ],
+      "score": 50,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 0,
+        "impact": 0,
+        "impact_label": "informational",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": false
     },
     {
       "title": "Financial capability in a digital age",
       "link": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
       "summary": "Speech by Nikhil Rathi, FCA chief executive at the Future of Financial Capability and Financial Services.\n\nToday in Newcastle, I've seen how technology is reshaping financial lives, and heard from those seeing the effects first-hand. It’s reinforced just how much financial decision-making has changed. Teenagers get financial advice from 30-second videos. Parents are served ads promising to wipe ou",
-      "date": "2026-12-10T04:45:25.402903+00:00",
+      "date": "2026-12-10T20:23:38.485023+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -804,7 +808,7 @@
       "title": "M.R. Ratcliffe Consultants Limited enters administration",
       "link": "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration",
       "summary": "On 23 November 2026, M.R. Ratcliffe Consultants Limited entered administration. Lloyd Hinton and Kelly Knight of Insolve Plus were appointed joint administrators.\n\nThe joint administrators are responsible for managing the affairs of the firm during the administration process. They are officers of the court and need to comply with all insolvency law.The firm is authorised by the FCA to undertake in",
-      "date": "2026-12-10T04:45:25.402858+00:00",
+      "date": "2026-12-10T20:23:38.484951+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -834,7 +838,7 @@
       "title": "The danger of waiting for certainty",
       "link": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
       "summary": "Speech by Nikhil Rathi, FCA chief executive at the Defence Investment Summit.\n\nIn March 1939, Sir John Anderson, the Scottish civil servant and MP dubbed the 'Home Front Prime Minister', addressed Parliament.He issued a stark warning: across industry, defence precautions were being implemented too slowly.Because businesses were waiting to be told their responsibilities by government.No one in Brit",
-      "date": "2026-12-10T04:45:25.402821+00:00",
+      "date": "2026-12-10T20:23:38.484902+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -864,7 +868,7 @@
       "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
       "link": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
       "summary": "Updated rules and guidance set out today by the FCA will give firms confidence to offer more help to hundreds of thousands of people.\n\nThe changes are designed to make it easier for firms to offer limited scope advice on the specific decisions consumers need help with, such as investing savings or making pension choices and to develop more tiered ongoing advice services that meet different consume",
-      "date": "2026-12-10T04:45:25.402784+00:00",
+      "date": "2026-12-10T20:23:38.484849+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -892,7 +896,7 @@
       "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
       "link": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
       "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market.\n\nThese weaknesses have been exploited through widespread poor practice, undermining effective competition and the integrity of the market, an interim review by the FCA has found.Motor finance claims firms had, on average, funding",
-      "date": "2026-12-10T04:45:25.402742+00:00",
+      "date": "2026-12-10T20:23:38.484794+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -920,7 +924,7 @@
       "title": "Litigation funding: access to justice does not justify breaking the law",
       "link": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
       "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial means for claims management and law firms to bring claims on behalf of others. The UK is a major global litigation centre",
-      "date": "2026-12-10T04:45:25.402696+00:00",
+      "date": "2026-12-10T20:23:38.484739+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -948,7 +952,7 @@
       "title": "Globacap Limited enters liquidation",
       "link": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
       "summary": "Globacap Limited (Globacap) entered Creditors’ Voluntary Liquidation on 3 December 2026. Paul Williams and James Sleight, of PKF Littlejohn Advisory, were appointed as joint liquidators following an application by its directors.\n\nGlobacap (authorised by the FCA under Firm Reference Number: 811661) provided technology that allowed investors to buy and sell private market investments, including deal",
-      "date": "2026-12-10T04:45:25.402648+00:00",
+      "date": "2026-12-10T20:23:38.484683+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -976,7 +980,7 @@
       "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
       "summary": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank).\n\nTokenisation can make capital markets more efficient and effective and in doing so could help drive UK economic growth. One estimate suggests it could add up to £33 billion a year to UK GDP by 2035, with two-thirds of that gain outside the f",
-      "date": "2026-12-10T04:45:25.402597+00:00",
+      "date": "2026-12-10T20:23:38.484614+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -1004,7 +1008,7 @@
       "title": "Home and travel insurance: update on our commitments",
       "link": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
       "summary": "The FCA has seen encouraging improvements in home and travel insurance claims handling following Which?’s super-complaint, and will continue monitoring firms and taking action to ensure better consumer outcomes.\n\nWe have made substantial progress against the commitments we made in response to Which?'s super-complaint on home and travel insurance in December 2025, and firms have changed how they wo",
-      "date": "2026-12-10T04:45:25.402473+00:00",
+      "date": "2026-12-10T20:23:38.484550+00:00",
       "source": "FCA",
       "country": "UK",
       "flag": "🇬🇧",
@@ -1029,6 +1033,288 @@
       "is_uk": true
     },
     {
+      "title": "Making fca.org.uk simpler, clearer and easier to use",
+      "link": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+      "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantly making changes to our site to make our information and services easier to find and understand.We're keen to better und",
+      "date": "2026-12-10T20:23:38.484404+00:00",
+      "source": "FCA",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Financial Crime",
+        "Conduct"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 3,
+        "aml_keywords": [
+          "str"
+        ],
+        "uk_bonus": 15,
+        "impact": 6,
+        "impact_label": "guidance",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Find out if you can get an exemption from Making Tax Digital for Income Tax",
+      "link": "https://www.gov.uk/guidance/find-out-if-you-can-get-an-exemption-from-making-tax-digital-for-income-tax",
+      "summary": "Check if you can get an exemption from Making Tax Digital for Income Tax and how it applies.",
+      "date": "2026-12-10T14:56:45+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 65,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 0,
+        "impact_label": "informational",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Accredited official statistics: Monthly property transactions completed in the UK with value of £40,000 or above",
+      "link": "https://www.gov.uk/government/statistics/announcements/monthly-property-transactions-completed-in-the-uk-with-value-of-40000-or-above--117",
+      "summary": "This series looks at monthly property transactions completed in the UK with value of £40,000 or above.",
+      "date": "2026-12-10T14:50:44+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 65,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 0,
+        "impact_label": "informational",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Policy paper: Fuel Duty: extension to the cut in rates to July 2027",
+      "link": "https://www.gov.uk/government/publications/fuel-duty-extension-to-the-cut-in-rates-to-july-2027",
+      "summary": "This tax information and impact note is about the extension to the cut in Fuel Duty rates to July 2027.",
+      "date": "2026-12-10T14:21:21+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 5,
+        "impact_label": "policy",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Guidance: External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
+      "link": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
+      "summary": "Find the codes which can be used in Data Element 5/23 to identify the location where the goods may be examined for an external temporary storage facility (ETSF) (Appendix 16F).",
+      "date": "2026-12-10T13:41:19+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 71,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 6,
+        "impact_label": "guidance",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Official Statistics: Local sites and numbers of employees linked to businesses involved in international trade in goods, by subnational areas of the UK 2025",
+      "link": "https://www.gov.uk/government/statistics/announcements/local-sites-and-numbers-of-employees-linked-to-businesses-involved-in-international-trade-in-goods-by-subnational-areas-of-the-uk-2025",
+      "summary": "This release reports on the number of local sites and the number of employees within each ITL3 area linked to a business carrying out international trade in goods.",
+      "date": "2026-12-10T13:09:28+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 65,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 0,
+        "impact_label": "informational",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Check if a business is registered for money laundering supervision",
+      "link": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+      "summary": "Find out if a business has registered with HMRC under the money laundering regulations and report them if they have not.",
+      "date": "2026-12-10T12:46:06+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 75,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 5,
+        "aml_keywords": [
+          "money laundering"
+        ],
+        "uk_bonus": 15,
+        "impact": 5,
+        "impact_label": "regulation",
+        "trust": 10
+      },
+      "is_aml": true,
+      "is_uk": true
+    },
+    {
+      "title": "Capital Gains Manual",
+      "link": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual",
+      "summary": "HMRC is reviewing the CG Manual to ensure it provides\nHMRC’s interpretation of relevant legislation where there is more than one\nreasonable view of how rules work.Where material in the CG Manual isn’t\nproviding an interpretation, that material is being removed. Where appropriate,\nmaterial will be reproduced elsewhere and linked from the CG Manual.",
+      "date": "2026-12-10T12:40:56+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 69,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 4,
+        "impact_label": "rule",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
+      "link": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+      "summary": "Check the availability and any issues affecting the Report Pillar 2 top-up taxes service.",
+      "date": "2026-12-10T12:12:33+00:00",
+      "source": "HMRC",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "category": "Regulator",
+      "tags": [
+        "AML",
+        "Tax",
+        "Financial Crime"
+      ],
+      "score": 71,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 15,
+        "impact": 6,
+        "impact_label": "guidance",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": true
+    },
+    {
+      "title": "Counter Terrorism Designations and Designation Update; Issuance of Amended Venezuela-related General License and Frequently Asked Question",
+      "link": "https://ofac.treasury.gov/recent-actions/20261210",
+      "summary": "",
+      "date": "2026-12-10T00:00:00+00:00",
+      "source": "OFAC",
+      "country": "US",
+      "flag": "🇺🇸",
+      "category": "Sanctions",
+      "tags": [
+        "Sanctions"
+      ],
+      "score": 50,
+      "score_breakdown": {
+        "recency": 40,
+        "recency_label": "today",
+        "aml": 0,
+        "aml_keywords": [],
+        "uk_bonus": 0,
+        "impact": 0,
+        "impact_label": "informational",
+        "trust": 10
+      },
+      "is_aml": false,
+      "is_uk": false
+    },
+    {
       "title": "EBA E-mail alert 9 December, 2026",
       "link": "https://www.eba.europa.eu/node/20348",
       "summary": "EBA E-mail alert 9 December, 2026\n\n  \n    Date\n          09/12/2026\n\n      \n\nAnonymous (not verified)\n\nWed, 12/09/2026 - 17:00\n\n\n            \n\n      \n  \n    News &amp; Press\n          The EBA finds current regulatory framework effective in managing residual credit losses\n          New EU-wide repository brings together financial education initiatives from national financial authorities",
@@ -1042,10 +1328,10 @@
         "Prudential",
         "Banking"
       ],
-      "score": 55,
+      "score": 47,
       "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
+        "recency": 32,
+        "recency_label": "yesterday",
         "aml": 0,
         "aml_keywords": [],
         "uk_bonus": 0,
@@ -1055,290 +1341,6 @@
       },
       "is_aml": false,
       "is_uk": false
-    },
-    {
-      "title": "Accredited official statistics: UK regional trade in goods statistics, third quarter, July to September 2026",
-      "link": "https://www.gov.uk/government/statistics/announcements/uk-regional-trade-in-goods-statistics-third-quarter-july-to-september-2026",
-      "summary": "This quarterly release is a disaggregation of the UK overseas trade in goods statistics with further breakdown to nine English Government Regions, Scotland, Wales and Northern Ireland.",
-      "date": "2026-12-09T15:58:30+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "HMRC email updates, videos and webinars for Self Assessment",
-      "link": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
-      "summary": "Learn more about getting started with Self Assessment including registration, tax returns, tax bills and payments.",
-      "date": "2026-12-09T15:36:30+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 68,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 3,
-        "aml_keywords": [
-          "str"
-        ],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Business Income Manual",
-      "link": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual",
-      "summary": "Supplementary guidance on how to check tax calculations or work out the trading profits of a business for Self Assessment tax return.",
-      "date": "2026-12-09T15:24:30+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 6,
-        "impact_label": "guidance",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Form: Defer payment of Class 1 National Insurance contributions (CA72A)",
-      "link": "https://www.gov.uk/government/publications/national-insurance-application-for-deferment-of-payment-of-class-1-national-insurance-contributions-ca72a",
-      "summary": "Apply to pay your National Insurance contributions at a later date.",
-      "date": "2026-12-09T14:21:58+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Send an excise duty return as a registered or certified consignee in Northern Ireland",
-      "link": "https://www.gov.uk/guidance/send-a-return-of-excise-duty-for-registered-consignees-or-certified-consignees-in-northern-ireland",
-      "summary": "Submit an excise duty return as a registered consignee or certified consignee in Northern Ireland, using form HM2.",
-      "date": "2026-12-09T14:20:13+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Imported Carbon Border Adjustment (CBAM) goods that may not contribute towards the registration threshold",
-      "link": "https://www.gov.uk/guidance/imported-carbon-border-adjustment-cbam-goods-that-may-not-contribute-towards-the-registration-threshold",
-      "summary": "Find out which imported CBAM goods may not contribute towards the registration threshold of £50,000.",
-      "date": "2026-12-09T14:16:08+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 68,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 3,
-        "aml_keywords": [
-          "str"
-        ],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Guidance: Intrastat: service availability and issues",
-      "link": "https://www.gov.uk/government/publications/intrastat-is2-service-availability-and-issues",
-      "summary": "Check the availability and any issues affecting the Intrastat (IS2) online service.",
-      "date": "2026-12-09T13:13:04+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 6,
-        "impact_label": "guidance",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Guidance: Digital platform reporting: service availability and issues",
-      "link": "https://www.gov.uk/government/publications/digital-platform-reporting-service-availability-and-issues",
-      "summary": "Check the availability and any issues affecting the digital platform reporting service.",
-      "date": "2026-12-09T13:07:02+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 6,
-        "impact_label": "guidance",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "Form: Excise movements: notice of intention to claim drawback (EX75)",
-      "link": "https://www.gov.uk/government/publications/excise-movements-notice-of-intention-to-claim-drawback-ex75",
-      "summary": "Tell HMRC that you plan to make a claim for excise duty drawback by email, post or online.",
-      "date": "2026-12-09T11:27:02+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
-    },
-    {
-      "title": "UK Trade Tariff: duty suspensions and autonomous tariff quotas",
-      "link": "https://www.gov.uk/guidance/duty-suspensions-and-tariff-quotas",
-      "summary": "Temporary duty suspensions and autonomous tariff quotas (ATQs) for importing goods into the UK.",
-      "date": "2026-12-09T11:00:05+00:00",
-      "source": "HMRC",
-      "country": "UK",
-      "flag": "🇬🇧",
-      "category": "Regulator",
-      "tags": [
-        "AML",
-        "Tax",
-        "Financial Crime"
-      ],
-      "score": 65,
-      "score_breakdown": {
-        "recency": 40,
-        "recency_label": "today",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 15,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": true
     },
     {
       "title": "Counter Terrorism and Counter Narcotics Designations",
@@ -1380,10 +1382,10 @@
         "Prudential",
         "Banking"
       ],
-      "score": 42,
+      "score": 34,
       "score_breakdown": {
-        "recency": 32,
-        "recency_label": "yesterday",
+        "recency": 24,
+        "recency_label": "2 days ago",
         "aml": 0,
         "aml_keywords": [],
         "uk_bonus": 0,
@@ -1434,10 +1436,10 @@
         "Prudential",
         "Banking"
       ],
-      "score": 40,
+      "score": 32,
       "score_breakdown": {
-        "recency": 24,
-        "recency_label": "2 days ago",
+        "recency": 16,
+        "recency_label": "3 days ago",
         "aml": 0,
         "aml_keywords": [],
         "uk_bonus": 0,
@@ -1544,10 +1546,10 @@
         "Prudential",
         "Banking"
       ],
-      "score": 21,
+      "score": 17,
       "score_breakdown": {
-        "recency": 8,
-        "recency_label": "this week",
+        "recency": 4,
+        "recency_label": "last 2 weeks",
         "aml": 3,
         "aml_keywords": [
           "str"
@@ -1779,32 +1781,6 @@
       "link": "https://ofac.treasury.gov/recent-actions/20261113",
       "summary": "",
       "date": "2026-11-13T00:00:00+00:00",
-      "source": "OFAC",
-      "country": "US",
-      "flag": "🇺🇸",
-      "category": "Sanctions",
-      "tags": [
-        "Sanctions"
-      ],
-      "score": 10,
-      "score_breakdown": {
-        "recency": 0,
-        "recency_label": "older",
-        "aml": 0,
-        "aml_keywords": [],
-        "uk_bonus": 0,
-        "impact": 0,
-        "impact_label": "informational",
-        "trust": 10
-      },
-      "is_aml": false,
-      "is_uk": false
-    },
-    {
-      "title": "Iran Designation Update",
-      "link": "https://ofac.treasury.gov/recent-actions/20261109",
-      "summary": "",
-      "date": "2026-11-09T00:00:00+00:00",
       "source": "OFAC",
       "country": "US",
       "flag": "🇺🇸",
